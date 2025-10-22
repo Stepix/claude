@@ -1,0 +1,13 @@
+{
+  "max_workers": 4,
+  "page_load_timeout": 60,
+  "wait_after_load": 8,
+  "retry_attempts": 3,
+  "backup_interval": 10,
+  "headless": true,
+  "disable_images": true,
+  "output_dir": "output",
+  "save_html_pages": false,
+  "save_backup": true,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
