@@ -69,6 +69,7 @@ setup(
     entry_points={
         "console_scripts": [
             "scraper-emendamenti=scraper_emendamenti.cli:main",
+            "datacenter-monitor=datacenter_monitor.cli:main",
         ],
     },
     include_package_data=True,
